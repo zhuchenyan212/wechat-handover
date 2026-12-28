@@ -1,0 +1,38 @@
+{
+  "name": "wechat-handover",
+  "version": "1.1.2",
+  "description": "个微离职交接怎么移交？面向个人微信号/个微运营者的离职交接与账号继承 Skill。覆盖个微离职交接、个人微信账号交接、微信号客户交接、微信交接清单、个微离职客户移交、个人微信工作号继承、微信交接文档、客户资源交接、个微交接确认、个人微信团队",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微离职交接",
+    "个人微信账号交接",
+    "微信号客户交接",
+    "微信交接清单",
+    "个微离职客户移交",
+    "客户资源交接",
+    "交接完成度",
+    "账号继承检查"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-handover",
+    "plugin_name": "个人微信号离职交接与账号继承",
+    "task_label": "离职交接",
+    "skill_name": "个人微信号离职交接与账号继承"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  }
+}
